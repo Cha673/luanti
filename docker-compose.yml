@@ -9,8 +9,8 @@ services:
     expose:
       - "30000"
     volumes:
-      - ./minetest/minetest.conf:/home/minetest/.minetest/minetest.conf:ro
-      - luanti_data:/home/minetest/.minetest
+      - ./minetest/minetest.conf:/etc/minetest/minetest.conf:ro
+      - luanti_data:/var/lib/minetest
     networks:
       - backend
 
